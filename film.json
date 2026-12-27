@@ -1,0 +1,9 @@
+{
+  "title": "中国·靖宇",
+  "title_en": "JINGYU · CHINA",
+  "seal": "靖宇",
+  "ending": ["心往长白山", "暖在靖宇"],
+  "accent_char": "暖",
+  "font": "C:/Windows/Fonts/simsun.ttc",
+  "font_index": {"regular": 0, "bold": 0, "latin": 0, "seal": 0}
+}
